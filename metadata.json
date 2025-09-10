@@ -1,0 +1,5 @@
+{
+  "name": "Modern To-Do List",
+  "description": "A sleek and modern to-do list application where you can manage your daily tasks. Add, update, and delete tasks with both a title and a specific time, all in an easy-to-use interface.",
+  "requestFramePermissions": []
+}
